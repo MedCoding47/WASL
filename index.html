@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WASL video portfolio</title>
+<meta name="description" content="We turn podcast episodes into short reels with 3D scenes and moving words. Watch five samples.">
+<meta property="og:title" content="WASL: your podcast, turned into reels people stop for">
+<meta property="og:description" content="3D scenes, moving words and sound, made new for every reel. Watch five samples.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://medcoding47.github.io/WASL/">
+<meta property="og:image" content="https://medcoding47.github.io/WASL/share.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;700&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0B0D10;--ink:#fff;--soft:#B9BEC6;--or:#FF6B00;--am:#FFC078;--line:#2A2F37}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Manrope,"IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+[dir=rtl] body{font-family:"IBM Plex Sans Arabic",Manrope,system-ui,sans-serif}
+.band{padding:clamp(36px,6vw,84px) max(5vw,18px)}.in{max-width:1180px;margin:auto}
+h1,h2,h3,p{margin:0}h1,h2{font-weight:800;line-height:1.08;letter-spacing:-.02em;text-wrap:balance}
+[dir=rtl] h1,[dir=rtl] h2{font-weight:700;letter-spacing:0;line-height:1.3}
+h1{font-size:clamp(36px,5.4vw,56px)}h2{font-size:clamp(28px,3.6vw,42px)}h3{font-size:18px;line-height:1.35}
+a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}:focus-visible{outline:3px solid var(--am);outline-offset:3px}
+header{padding:16px max(5vw,18px)}header .in{display:flex;align-items:center;gap:12px}
+header svg{width:38px;height:38px}header b{font-size:21px;font-weight:800;margin-inline-end:auto}
+.lang{display:flex;gap:2px}.lang button{background:none;border:0;min-width:44px;min-height:44px;color:var(--soft);border-radius:10px}.lang [aria-pressed=true]{color:var(--ink);font-weight:800;box-shadow:inset 0 -3px var(--or);border-radius:0}
+.hero{padding-top:clamp(16px,3vw,40px)}.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero p{color:var(--soft);font-size:19px;margin:20px 0 28px;max-width:30em}
+.cta{display:inline-flex;align-items:center;min-height:52px;padding:0 26px;background:var(--or);color:#0B0D10;font-weight:800;text-decoration:none;border-radius:14px}
+.weave{position:relative;aspect-ratio:1/.98}
+.weave figure{margin:0;position:absolute;border:5px solid var(--or);border-radius:18px;overflow:hidden;background:#000}
+.weave img,.weave video{display:block;width:100%;height:100%;object-fit:cover}
+.raw{left:0;bottom:0;width:80%;aspect-ratio:16/9}.reel{right:0;top:0;height:92%;aspect-ratio:9/16}
+.weave figcaption{position:absolute;bottom:0;inset-inline:0;padding:26px 14px 10px;font-size:14px;font-weight:600;background:linear-gradient(transparent,rgba(0,0,0,.85))}
+.raw figcaption{padding-inline-end:55%}[dir=rtl] .raw figcaption{text-align:left;padding-inline:55% 14px}
+.work{background:#14171C}.work p.n{color:var(--soft);margin:14px 0 30px;max-width:44em}
+.reels{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.card button{display:block;position:relative;width:100%;padding:0;border:0;background:#000;border-radius:16px;overflow:hidden;aspect-ratio:9/16}
+.card video{width:100%;height:100%;object-fit:cover;display:block}
+.card i{position:absolute;left:50%;top:50%;width:62px;height:62px;margin:-31px;border-radius:50%;background:var(--or);display:grid;place-items:center;transition:opacity .2s}
+.card i::after{content:"";border:11px solid transparent;border-left:17px solid #0B0D10;border-right:0;margin-left:5px}.on i{opacity:0}
+.card h3{margin-top:14px}.card p{color:var(--soft);font-size:14.5px;line-height:1.5;margin-top:4px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,4vw,48px);margin-top:34px;padding:0;list-style:none}
+.steps li{border-top:4px solid var(--or);padding-top:18px}.steps p{color:var(--soft);margin-top:8px}
+.price{background:var(--or);color:#0B0D10}.price .in{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,5vw,64px)}
+[dir=rtl] .price strong{text-align:right}
+.price strong{display:block;font-size:clamp(54px,9vw,104px);line-height:1;font-weight:800;letter-spacing:-.04em}.price h3{font-size:22px;margin:12px 0 6px;font-weight:800}
+.talk .in{display:flex;flex-wrap:wrap;gap:28px 60px;align-items:end;justify-content:space-between}
+.mail{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:22px;font-size:clamp(18px,2.6vw,25px);font-weight:800}
+.mail button{border:2px solid var(--line);background:none;border-radius:12px;min-height:44px;padding:0 16px;font-size:15px}
+footer{padding:22px max(5vw,18px) 34px;color:var(--soft);font-size:14px}footer .in{border-top:1px solid var(--line);padding-top:18px}
+@media(max-width:1000px){.reels{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1*max(5vw,18px));padding-inline:max(5vw,18px);scroll-padding-inline:max(5vw,18px)}.card{flex:0 0 min(62vw,250px);scroll-snap-align:start}}
+@media(max-width:760px){.hero .in,.steps,.price .in{grid-template-columns:minmax(0,1fr)}.weave{max-width:460px;width:100%;margin:auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card i{transition:none}}
+</style></head><body>
+<header><div class="in"><svg viewBox="0 0 950 950" aria-hidden="true"><path fill="#FF6B00" d="M600 500L712.5 500A87.5 87.5 0 0 1 800 587.5L800 862.5A87.5 87.5 0 0 1 712.5 950L87.5 950A87.5 87.5 0 0 1 0 862.5L0 587.5A87.5 87.5 0 0 1 87.5 500L475 500L475 575L87.5 575A12.5 12.5 0 0 0 75 587.5L75 862.5A12.5 12.5 0 0 0 87.5 875L712.5 875A12.5 12.5 0 0 0 725 862.5L725 587.5A12.5 12.5 0 0 0 712.5 575L600 575ZM700 800L587.5 800A87.5 87.5 0 0 1 500 712.5L500 87.5A87.5 87.5 0 0 1 587.5 0L862.5 0A87.5 87.5 0 0 1 950 87.5L950 712.5A87.5 87.5 0 0 1 862.5 800L825 800L825 725L862.5 725A12.5 12.5 0 0 0 875 712.5L875 87.5A12.5 12.5 0 0 0 862.5 75L587.5 75A12.5 12.5 0 0 0 575 87.5L575 712.5A12.5 12.5 0 0 0 587.5 725L700 725Z"/><path fill="#FFC078" d="M600 600L700 600L700 700L600 700Z"/></svg><b>WASL</b>
+<div class="lang" role="group" aria-label="Language"><button id="l-en" data-l="en">EN</button><button id="l-ar" data-l="ar" lang="ar">عربي</button><button id="l-fr" data-l="fr">FR</button></div></div></header>
+<main>
+<section class="band hero"><div class="in"><div><h1 data-t="h1">Your podcast, turned into reels people stop for</h1><p data-t="sub">We take one strong minute from your episode and build a world around it: 3D scenes, moving words and sound, made new for every reel.</p><a class="cta" href="#work" data-t="cta">Watch the reels</a></div>
+<div class="weave"><figure class="raw"><img src="raw.jpg" alt=""><figcaption data-t="raw">The episode</figcaption></figure><figure class="reel"><video id="hv" src="c01_bus.mp4" poster="c01_bus.jpg" muted loop autoplay playsinline preload="metadata"></video><figcaption data-t="out">The reel</figcaption></figure></div></div></section>
+<section class="band work" id="work"><div class="in"><h2 data-t="h2">Five reels, five different worlds</h2><p class="n" data-t="note">These are samples we made to show our style. Four use short parts of public podcasts, with credit to the show; they were not ordered by the speakers. Tap one to play it with sound.</p><div class="reels" id="reels"></div></div></section>
+<section class="band"><div class="in"><h2 data-t="how">How we work</h2><ol class="steps"><li><h3 data-t="s1">You send a link</h3><p data-t="p1">An episode on YouTube is enough. No files to prepare.</p></li><li><h3 data-t="s2">You approve the pictures</h3><p data-t="p2">We pick the moments and show you the scenes before we animate them.</p></li><li><h3 data-t="s3">You get reels ready to post</h3><p data-t="p3">Vertical, full HD, with captions, for Instagram, TikTok and YouTube Shorts.</p></li></ol></div></section>
+<section class="band price"><div class="in"><div><strong dir="ltr">$50</strong><h3 data-t="o1">Trial: 5 reels</h3><p data-t="q1">From one of your episodes, to see if we fit.</p></div><div><strong dir="ltr">$300</strong><h3 data-t="o2">Monthly: 12 reels</h3><p data-t="q2">Three new reels every week.</p></div></div></section>
+<section class="band talk" id="contact"><div class="in"><div><h2 data-t="talk">Send us your best episode</h2><div class="mail"><a dir="ltr" href="mailto:forge.clups@gmail.com">forge.clups@gmail.com</a><button id="copy" data-t="copy">Copy email</button></div></div><a class="cta" href="https://www.instagram.com/forge.clups/" dir="ltr">Instagram @forge.clups</a></div></section>
+</main><footer><div class="in" data-t="foot">WASL (وصل) means “connection” in Arabic. The podcasts shown belong to their owners.</div></footer>
+<script>{
+const R=[["c01_bus",{en:["The wrong bus","Sheikh Alaa Jaber, Noorcast. One desert, one camera, no cuts."],ar:["الحافلة الخطأ","الشيخ علاء جابر، نوركاست. صحراء واحدة وكاميرا واحدة بلا قطع."],fr:["Le mauvais bus","Cheikh Alaa Jaber, Noorcast. Un désert, une caméra, aucune coupe."]}],
+["c02_burn",{en:["Burn your worries","Sheikh Alaa Jaber, Noorcast. A page is written, burns and falls."],ar:["احرق همومك","الشيخ علاء جابر، نوركاست. ورقة تُكتب ثم تحترق وتسقط."],fr:["Brûle tes soucis","Cheikh Alaa Jaber, Noorcast. Une page s’écrit, brûle et tombe."]}],
+["b03_sujood",{en:["Every step up","Noorcast. Stone steps that light up and climb to a gate."],ar:["بكثرة السجود","نوركاست. درجات من حجر تضيء وتصعد إلى باب."],fr:["Chaque marche","Noorcast. Des marches de pierre s’allument et montent vers une porte."]}],
+["b02_fadl",{en:["Fair or generous","Yasser Al-Hazimi, Bidoon Waraq. Paper, black and one orange."],ar:["العدل والفضل","ياسر الحزيمي، بودكاست بدون ورق. ورق وأسود وبرتقالي واحد."],fr:["Juste ou généreux","Yasser Al-Hazimi, Bidoon Waraq. Papier, noir et un seul orange."]}],
+["b01_thalath",{en:["What stays","No footage, only a voice-over. One object for every key word."],ar:["ما يبقى","بلا تصوير، تعليق صوتي فقط. مجسّم لكل كلمة مهمة."],fr:["Ce qui reste","Sans images filmées, juste une voix off. Un objet pour chaque mot clé."]}]];
+const T={ar:{h1:"نحوّل حلقتك إلى مقاطع يتوقف عندها الناس",sub:"نأخذ أقوى دقيقة من حلقتك ونبني حولها عالمًا كاملًا: مشاهد ثلاثية الأبعاد وكلمات متحركة وصوت، جديدة في كل مقطع.",cta:"شاهد المقاطع",raw:"الحلقة",out:"المقطع",h2:"خمسة مقاطع، خمسة عوالم",note:"هذه نماذج صنعناها لنريك أسلوبنا. أربعة منها من أجزاء قصيرة من بودكاستات منشورة مع ذكر المصدر، ولم يطلبها المتحدثون منّا. اضغط على أي مقطع لتشغيله مع الصوت.",how:"كيف نعمل",s1:"ترسل لنا رابطًا",p1:"يكفي رابط الحلقة على يوتيوب، دون تجهيز ملفات.",s2:"توافق على الصور",p2:"نختار اللحظات ونريك المشاهد قبل أن نحرّكها.",s3:"تستلم مقاطع جاهزة للنشر",p3:"طولية بدقة كاملة ومع النص، لإنستغرام وتيك توك ويوتيوب.",o1:"تجربة: ٥ مقاطع",q1:"من حلقة واحدة من حلقاتك، لترى إن كنا نناسبك.",o2:"شهريًا: ١٢ مقطعًا",q2:"ثلاثة مقاطع جديدة كل أسبوع.",talk:"أرسل لنا أفضل حلقاتك",copy:"انسخ البريد",foot:"البودكاستات المعروضة ملك لأصحابها."},
+fr:{h1:"Votre podcast, en reels qui arrêtent le pouce",sub:"Nous prenons une minute forte de votre épisode et créons un monde autour : scènes 3D, mots animés et son, nouveaux pour chaque reel.",cta:"Voir les reels",raw:"L’épisode",out:"Le reel",h2:"Cinq reels, cinq mondes différents",note:"Ce sont des exemples réalisés pour montrer notre style. Quatre utilisent de courts extraits de podcasts publics, avec la source ; les intervenants ne les ont pas commandés. Touchez un reel pour le lire avec le son.",how:"Notre façon de travailler",s1:"Vous envoyez un lien",p1:"Un épisode sur YouTube suffit. Aucun fichier à préparer.",s2:"Vous validez les images",p2:"Nous choisissons les moments et vous montrons les scènes avant de les animer.",s3:"Vous recevez des reels prêts à publier",p3:"Format vertical, Full HD, avec le texte, pour Instagram, TikTok et YouTube Shorts.",o1:"Essai : 5 reels",q1:"À partir d’un de vos épisodes, pour voir si nous vous convenons.",o2:"Par mois : 12 reels",q2:"Trois nouveaux reels chaque semaine.",talk:"Envoyez-nous votre meilleur épisode",copy:"Copier l’e-mail",foot:"WASL (وصل) veut dire « lien » en arabe. Les podcasts montrés appartiennent à leurs auteurs."}};
+const $=s=>document.querySelectorAll(s),en={},box=document.getElementById("reels"),hv=document.getElementById("hv"),copy=document.getElementById("copy");$("[data-t]").forEach(e=>en[e.dataset.t]=e.textContent);T.en=en;let L="en";
+box.innerHTML=R.map(([f])=>`<article class="card"><button id="r-${f}"><video src="${f}.mp4" poster="${f}.jpg" playsinline preload="none"></video><i></i></button><h3></h3><p></p></article>`).join("");
+const set=l=>{L=l;document.documentElement.lang=l;document.documentElement.dir=l==="ar"?"rtl":"ltr";$("[data-t]").forEach(e=>e.textContent=T[l][e.dataset.t]);$(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===l));$(".card").forEach((c,i)=>{const [h,p]=R[i][1][l];c.querySelector("h3").textContent=h;c.querySelector("p").textContent=p;c.querySelector("button").setAttribute("aria-label",h)})};
+const route=()=>{const h=location.hash.slice(1);if(T[h])set(h)};
+$(".lang button").forEach(b=>b.addEventListener("click",()=>{set(b.dataset.l);history.replaceState(null,"","#"+b.dataset.l)}));
+$(".card").forEach(c=>{const v=c.querySelector("video"),b=c.querySelector("button");b.addEventListener("click",()=>{if(v.paused){$(".card video").forEach(o=>o!==v&&o.pause());v.play().catch(()=>{})}else v.pause()});v.addEventListener("play",()=>c.classList.add("on"));v.addEventListener("pause",()=>c.classList.remove("on"));v.addEventListener("ended",()=>{v.currentTime=0})});
+if(matchMedia("(prefers-reduced-motion:reduce)").matches){hv.autoplay=false;hv.pause()}else hv.play().catch(()=>{});
+copy.addEventListener("click",()=>navigator.clipboard.writeText("forge.clups@gmail.com").then(()=>{copy.textContent="✓";setTimeout(()=>copy.textContent=T[L].copy,1500)}).catch(()=>{}));
+addEventListener("hashchange",route);set("en");route();
+}</script></body></html>
